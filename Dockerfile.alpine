@@ -19,5 +19,6 @@ RUN cmake -DENABLE_ZEROMQ=OFF .. && \
     make -j$(nproc) && \
     make install
 
-CMD ["sh", "-c", "./5g-sniffer/5g-sniffer /sniffer.toml"]
+CMD ["5g-sniffer", "/5g-sniffer/MSU-Private5G184205.toml"]
+
 

@@ -27,7 +27,7 @@
 
 using namespace std;
 
-/** 
+/**
  * Constructor for flow.
  *
  * @param path path to the file to write
@@ -77,7 +77,7 @@ void flow::wait_for_start_message_ack(zmq::socket_ref send_socket) {
       send_socket.send(identifier, zmq::send_flags::sndmore);
       send_socket.send(empty, zmq::send_flags::none);
       success = true;
-    } catch(zmq::error_t e) {
+    } catch(zmq::error_t& e) {
       if (e.num() != EHOSTUNREACH) {
         SPDLOG_ERROR("ZMQ error: {}", e.what());
       } else {
@@ -106,15 +106,15 @@ void flow::finish() {
     zmq::message_t empty;
     send_socket.send(std::move(identifier), zmq::send_flags::sndmore);
     auto result = send_socket.send(std::move(empty), zmq::send_flags::none);
-  } catch(zmq::error_t e) {  // Ignore stop message that don't arrive because the flow already stopped
+  } catch(zmq::error_t& e) {  // Ignore stop message that don't arrive because the flow already stopped
     if (e.num() != EHOSTUNREACH) {
       SPDLOG_ERROR("ZMQ error: {}", e.what());
     }
   }
 }
 
-/** 
- * 
+/**
+ *
  *
  * @param samples shared_ptr to sample buffer
  */
@@ -124,7 +124,7 @@ void flow::process(shared_ptr<vector<complex<float>>>& samples, int64_t metadata
   // payload.append(metadata_);
   metadata = metadata_;
   // zmq::message_t meta(metadata_);
-  
+
   send_socket.send(std::move(identifier), zmq::send_flags::sndmore);
   // send_socket.send(std::move(meta), zmq::send_flags::sndmore);
   auto result = send_socket.send(std::move(payload), zmq::send_flags::none);

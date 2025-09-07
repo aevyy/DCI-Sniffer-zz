@@ -24,7 +24,7 @@
 
 using namespace std;
 
-/** 
+/**
  * Constructor for file_sink.
  *
  * @param path path to the file to write
@@ -34,14 +34,14 @@ file_sink::file_sink(string path) :
     SPDLOG_DEBUG("Opening file_sink to {}", path);
 }
 
-/** 
+/**
  * Destructor for file_sink.
  */
 file_sink::~file_sink() {
   f.close();
 }
 
-/** 
+/**
  * Writes vector of complex samples held in shared_ptr to a file.
  *
  * @param samples shared_ptr to sample buffer to write

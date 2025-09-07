@@ -145,5 +145,5 @@ void rotate(vector<complex<float>>& output, span<complex<float>> input, float fr
   complex<float> phase_start(1.0, 0.0);
   complex<float> complex_phase_rotation_per_t(std::cos(phase_rotation_per_t), std::sin(phase_rotation_per_t));
 
-  volk_32fc_s32fc_x2_rotator_32fc(output.data(), input.data(), complex_phase_rotation_per_t, &phase_start, input.size()); 
+  volk_32fc_s32fc_x2_rotator_32fc(output.data(), input.data(), complex_phase_rotation_per_t, &phase_start, input.size());
 }

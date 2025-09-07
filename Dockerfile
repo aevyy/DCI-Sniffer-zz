@@ -21,4 +21,4 @@ RUN cmake ..
 
 RUN make -j$(nproc) && make install && ldconfig
 
-CMD ["sh", "-c", "5g-sniffer /sniffer.toml"]
+CMD ["5g-sniffer", "/5g-sniffer/MSU-Private5G184205.toml"]

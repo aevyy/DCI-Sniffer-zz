@@ -1,0 +1,43 @@
+[INFO] [UHD] linux; GNU C++ version 11.2.0; Boost_107400; UHD_4.1.0.5-3
+[INFO] [LOGGING] Fastpath logging disabled at runtime.
+[INFO] [UHD RF] RF UHD Generic instance constructed
+[31m/home/avi/5g-sniffer/lib/src/phy/rf/rf_uhd_imp.cc:932: uhd_init failed, freeing...[0m
+[ERROR] [UHD RF] LookupError: KeyError: No devices found for ----->
+Device Address:
+    type: b200
+    master_clock_rate: 23.04e6
+
+[zmq] Error: Neither Tx port nor Rx port specified.
+[file] Error: Neither tx nor rx specificed for channel 0.
+[31m/home/avi/5g-sniffer/lib/src/phy/rf/rf_imp.c:149: Failed to open a RF frontend device. Please check the available srsRAN CMAKE options to verify what RF frontend devices have been detected in your system[0m
+Active RF plugins: libsrsran_rf_uhd.so libsrsran_rf_zmq.so
+Inactive RF plugins: 
+Loading configuration file ./MSU-Private5G184205.toml
+Config contains 1 PDCCHs
+AL corr in the toml
+AL corr in the toml element 1.000000
+AL corr in the toml element 0.500000
+AL corr in the toml element 0.500000
+AL corr in the toml element 1.000000
+AL corr in the toml element 1.000000
+num_candidates_per_AL in the toml, size is 5
+num_candidates_per_AL in the toml element 0
+num_candidates_per_AL in the toml element 4
+num_candidates_per_AL in the toml element 4
+num_candidates_per_AL in the toml element 0
+num_candidates_per_AL in the toml element 0
+Supported RF device list: UHD zmq file
+Trying to open RF device 'UHD'
+Opening USRP channels=1, args: type=b200,master_clock_rate=23.04e6
+Unable to open RF device 'UHD'
+Trying to open RF device 'zmq'
+Current sample rate is 1.92 MHz with a base rate of 23.04 MHz (x12 decimation)
+[zmq] zmq Tx port not specified. Disabling transmitter.
+[zmq] zmq Rx port not specified. Disabling receiver.
+Unable to open RF device 'zmq'
+Trying to open RF device 'file'
+Current sample rate is 1.92 MHz with a base rate of 23.04 MHz (x12 decimation)
+[file] file rx channel 0 not specified. Disabling receiver.
+[file] file tx channel 0 not specified. Disabling transmitter.
+Unable to open RF device 'file'
+[error] [10:44:59.907355 thread 291398] [main.cc:83] SDR exception: Failed to open SDR
