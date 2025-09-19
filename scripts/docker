@@ -1,0 +1,6 @@
+#!/bin/bash
+docker run --rm -it \
+  -v "$(pwd)/MSU-Private5G184205.toml:/5g-sniffer/MSU-Private5G184205.toml:z" \
+  -v "$(pwd)/data/pdcch_1842MHz.fc32:/data/sample.fc32:z" \
+  5gsniffer:latest
+

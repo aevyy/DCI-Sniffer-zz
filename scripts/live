@@ -1,0 +1,2 @@
+#!/bin/bash
+timeout 10s ./build/5g-sniffer/5g-sniffer ./iq_test.toml 2>&1 | ./scripts/live_dci.sh
