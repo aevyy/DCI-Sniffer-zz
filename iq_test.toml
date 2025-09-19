@@ -10,7 +10,7 @@ ssb_numerology = 0
 
 [[pdcch]]
 coreset_id = 1
-subcarrier_offset = 46
+subcarrier_offset = 424
 num_prbs = 41
 numerology = 0
 dci_sizes_list = [41]

@@ -1,2 +1,0 @@
-#!/bin/bash
-stdbuf -oL ./build/5g-sniffer/5g-sniffer ./iq_test.toml 2>&1 | tee ./outputs/dci.log

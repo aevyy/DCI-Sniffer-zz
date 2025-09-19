@@ -4,3 +4,5 @@ output
 scripts
 data
 gnb_ue_tr_working_wonfig.toml
+misc-sh
+.cache
