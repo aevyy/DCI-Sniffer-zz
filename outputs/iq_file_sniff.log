@@ -1,0 +1,394 @@
+Active RF plugins: libsrsran_rf_uhd.so libsrsran_rf_zmq.so
+Inactive RF plugins: 
+Loading configuration file ./MSU-Private5G184205.toml
+Config contains 1 PDCCHs
+AL corr in the toml
+AL corr in the toml element 1.000000
+AL corr in the toml element 0.500000
+AL corr in the toml element 0.500000
+AL corr in the toml element 1.000000
+AL corr in the toml element 1.000000
+num_candidates_per_AL in the toml, size is 5
+num_candidates_per_AL in the toml element 0
+num_candidates_per_AL in the toml element 4
+num_candidates_per_AL in the toml element 4
+num_candidates_per_AL in the toml element 0
+num_candidates_per_AL in the toml element 0
+DEBUG: in MAIN before creation: 0
+--- InfluxDB is DISABLED. Skipping client creating. ---
+[info] [14:28:45.816049 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 7, SCS: 0 
+[info] [14:28:45.832157 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 9, SCS: 0 
+[info] [14:28:45.840806 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 11, SCS: 0 
+[info] [14:28:45.851510 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 13, SCS: 0 
+[info] [14:28:45.860478 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 15, SCS: 0 
+[info] [14:28:45.870775 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 17, SCS: 0 
+[info] [14:28:45.880021 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 19, SCS: 0 
+[info] [14:28:45.890627 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 21, SCS: 0 
+[info] [14:28:45.899506 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 23, SCS: 0 
+[info] [14:28:45.911670 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 25, SCS: 0 
+[info] [14:28:45.920548 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 27, SCS: 0 
+[info] [14:28:45.931221 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 29, SCS: 0 
+[info] [14:28:45.942207 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 31, SCS: 0 
+[info] [14:28:45.954128 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 33, SCS: 0 
+[info] [14:28:45.965674 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 35, SCS: 0 
+[info] [14:28:45.982106 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 37, SCS: 0 
+[info] [14:28:45.995608 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 39, SCS: 0 
+[info] [14:28:46.011284 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 41, SCS: 0 
+[info] [14:28:46.025113 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 43, SCS: 0 
+[info] [14:28:46.039583 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 45, SCS: 0 
+[info] [14:28:46.051210 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 47, SCS: 0 
+[info] [14:28:46.067662 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 49, SCS: 0 
+[info] [14:28:46.082636 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 51, SCS: 0 
+[info] [14:28:46.097772 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 53, SCS: 0 
+[info] [14:28:46.110190 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 55, SCS: 0 
+[info] [14:28:46.153051 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 57, SCS: 0 
+[info] [14:28:46.172664 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 59, SCS: 0 
+[info] [14:28:46.199016 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 61, SCS: 0 
+[info] [14:28:46.232850 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 63, SCS: 0 
+[info] [14:28:46.264926 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 65, SCS: 0 
+[info] [14:28:46.294652 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 67, SCS: 0 
+[info] [14:28:46.349037 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 69, SCS: 0 
+[info] [14:28:46.399117 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 71, SCS: 0 
+[info] [14:28:46.449330 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 73, SCS: 0 
+[info] [14:28:46.507699 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 75, SCS: 0 
+[info] [14:28:46.551216 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 77, SCS: 0 
+[info] [14:28:46.598470 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 79, SCS: 0 
+[info] [14:28:46.658168 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 81, SCS: 0 
+[info] [14:28:46.703450 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 83, SCS: 0 
+[info] [14:28:46.788589 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 85, SCS: 0 
+[info] [14:28:46.852626 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 87, SCS: 0 
+[info] [14:28:46.919924 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 89, SCS: 0 
+[info] [14:28:46.982925 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 91, SCS: 0 
+[info] [14:28:47.072969 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 93, SCS: 0 
+[info] [14:28:47.135835 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 95, SCS: 0 
+[info] [14:28:47.196376 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 97, SCS: 0 
+[info] [14:28:47.263853 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 99, SCS: 0 
+[info] [14:28:47.319556 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 101, SCS: 0 
+[info] [14:28:47.385729 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 103, SCS: 0 
+[info] [14:28:47.439380 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 105, SCS: 0 
+[info] [14:28:47.528629 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 107, SCS: 0 
+[info] [14:28:47.623802 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 109, SCS: 0 
+[info] [14:28:47.703347 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 111, SCS: 0 
+[info] [14:28:47.744449 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 113, SCS: 0 
+[info] [14:28:47.773785 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 115, SCS: 0 
+[info] [14:28:47.805923 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 117, SCS: 0 
+[info] [14:28:47.832041 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 119, SCS: 0 
+[info] [14:28:47.872025 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 121, SCS: 0 
+[info] [14:28:47.904633 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 123, SCS: 0 
+[info] [14:28:47.951405 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 125, SCS: 0 
+[info] [14:28:48.022306 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 127, SCS: 0 
+[info] [14:28:48.096451 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 129, SCS: 0 
+[info] [14:28:48.149604 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 131, SCS: 0 
+[info] [14:28:48.255362 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 133, SCS: 0 
+[info] [14:28:48.304540 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 135, SCS: 0 
+[info] [14:28:48.360477 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 137, SCS: 0 
+[info] [14:28:49.067264 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 139, SCS: 0 
+[info] [14:28:49.142995 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 141, SCS: 0 
+[info] [14:28:49.206438 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 143, SCS: 0 
+[info] [14:28:49.493050 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 145, SCS: 0 
+[info] [14:28:49.537332 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 147, SCS: 0 
+[info] [14:28:49.631114 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 149, SCS: 0 
+[info] [14:28:49.766342 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 151, SCS: 0 
+[info] [14:28:50.009489 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 153, SCS: 0 
+[info] [14:28:50.105596 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 155, SCS: 0 
+[info] [14:28:50.325133 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 157, SCS: 0 
+[info] [14:28:50.692638 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 159, SCS: 0 
+[info] [14:28:50.867385 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 161, SCS: 0 
+[info] [14:28:51.036697 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 163, SCS: 0 
+[info] [14:28:51.118424 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 165, SCS: 0 
+[info] [14:28:51.262705 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 167, SCS: 0 
+[info] [14:28:51.300614 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 169, SCS: 0 
+[info] [14:28:51.371189 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 171, SCS: 0 
+[info] [14:28:51.409971 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 173, SCS: 0 
+[info] [14:28:51.466502 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 175, SCS: 0 
+[info] [14:28:51.563964 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 177, SCS: 0 
+[info] [14:28:51.837467 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 179, SCS: 0 
+[info] [14:28:51.882312 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 181, SCS: 0 
+[info] [14:28:52.062384 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 183, SCS: 0 
+[info] [14:28:52.126315 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 185, SCS: 0 
+[info] [14:28:52.213948 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 187, SCS: 0 
+[info] [14:28:52.291745 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 189, SCS: 0 
+[info] [14:28:52.354174 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 191, SCS: 0 
+[info] [14:28:52.554435 thread 45599] [syncer.cc:429] Got MIB
+SSB 
+ Cell ID: 1 
+ MIB: SFN: 193, SCS: 0 

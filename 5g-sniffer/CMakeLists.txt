@@ -14,6 +14,6 @@ add_dependencies(5g-sniffer srsran_phy srsran_common srsran_rf)
 
 target_link_libraries(5g-sniffer
                       fmt srsran_phy srsran_phch srsran_common
-                      srsran_rf volk liquid zmq)
+                      srsran_rf volk liquid zmq curl)
 
 install(TARGETS 5g-sniffer DESTINATION /usr/local/bin OPTIONAL)

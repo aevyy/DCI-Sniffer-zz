@@ -1,2 +1,2 @@
 #!/bin/bash
-./build/5g-sniffer/5g-sniffer ./MSU-Private5G184205.toml 2>&1 | tee ./outputs/dci.log
+stdbuf -oL ./build/5g-sniffer/5g-sniffer ./iq_test.toml 2>&1 | tee ./outputs/dci.log

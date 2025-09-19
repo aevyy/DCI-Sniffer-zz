@@ -640,4 +640,7 @@ add_custom_target(add_srsran_headers SOURCES ${HEADERS_ALL})
 include_directories(lib/include)
 add_subdirectory(lib)
 
+find_package(InfluxDB REQUIRED)
+include_directories(SYSTEM ${InfluxDB_INCLUDE_DIRS})
+
 add_subdirectory(5g-sniffer)

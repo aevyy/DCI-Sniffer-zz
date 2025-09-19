@@ -1,2 +1,6 @@
 build
 iq_1842MHz_pdcch_traffic.fc32
+output
+scripts
+data
+gnb_ue_tr_working_wonfig.toml
